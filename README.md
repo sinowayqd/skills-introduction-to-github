@@ -13,6 +13,13 @@
 - **SINOWAY SUPPLY CHAIN (QINGDAO) LTD.｜思诺威供应链（青岛）有限公司**：总经理。
 - **WAYLINK Shipping (M) Sdn. Bhd.｜马来西亚**：2023 年 10 月创立，拓展海外业务。
 
+## 专业擅长
+
+- 马来西亚、泰国全程物流解决方案
+- DDP 清关到门，包括敏感货物
+- 危化品国际物流一站式服务
+- 泛山东半岛公路转水路内支线物流服务
+
 ## 我的服务理念
 
 **靠谱，是合作的起点；客户成功，是方案设计的出发点。**
@@ -46,6 +53,13 @@ Hello, I'm Sean, based in Qingdao, Shandong, China. I have built my career in in
 After graduating in 2005 with a degree in Computer Science from Shandong Agricultural University, I joined SINOTRANS. Over 15 years, I grew from a frontline employee to lead the booking platform for Sinotrans Central China. In 2020, I joined MILKWAY, leading its freight forwarding business in Shandong. I later joined SINOWAY SUPPLY CHAIN (QINGDAO) LTD. (思诺威供应链（青岛）有限公司) as General Manager.
 
 In October 2023, we established WAYLINK Shipping (M) Sdn. Bhd. in Malaysia to expand overseas and help more Chinese businesses establish operations abroad and bring Chinese products to global markets.
+
+## Areas of Expertise
+
+- End-to-end logistics solutions for Malaysia and Thailand
+- DDP customs clearance and door-to-door delivery, including sensitive cargo
+- One-stop international logistics services for dangerous goods
+- Road-to-water feeder logistics across the broader Shandong Peninsula
 
 ## How I work
 
