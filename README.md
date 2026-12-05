@@ -13,6 +13,12 @@
 - **SINOWAY SUPPLY CHAIN (QINGDAO) LTD.｜思诺威供应链（青岛）有限公司**：总经理。
 - **WAYLINK Shipping (M) Sdn. Bhd.｜马来西亚**：2023 年 10 月创立，拓展海外业务。
 
+## 我的服务理念
+
+**靠谱，是合作的起点；客户成功，是方案设计的出发点。**
+
+我为人真诚、善良、直率，始终坚持以客户为中心、极致利他，致力于成为客户最可靠的物流合作伙伴和朋友。基于二十多年的行业经验与资源，我从客户角度出发，为每一位客户设计安全、可靠且经济的物流方案，帮助客户把货物和业务稳妥地送达目标市场。
+
 ## 联系方式
 
 - 中国手机：+86 18853236678
@@ -29,10 +35,6 @@
 
 中文 · 英语
 
-## 关于我
-
-我相信，物流连接的不只是货物，更是企业走向世界的机会。期待与合作伙伴携手，把可靠的供应链服务带到更多市场。
-
 > 个人职业经历与企业信息整理见 [`profile/Sean.md`](profile/Sean.md)。
 
 ---
@@ -45,6 +47,12 @@ After graduating in 2005 with a degree in Computer Science from Shandong Agricul
 
 In October 2023, we established WAYLINK Shipping (M) Sdn. Bhd. in Malaysia to expand overseas and help more Chinese businesses establish operations abroad and bring Chinese products to global markets.
 
+## How I work
+
+**Reliability comes first. The customer's perspective comes first in every solution.**
+
+I value sincerity, kindness, and direct communication. With a strongly customer-first and service-oriented mindset, I aim to be each customer's most reliable logistics partner and friend. Drawing on more than 20 years of industry experience and resources, I develop logistics solutions from the customer's perspective—balancing safety, reliability, and cost-effectiveness.
+
 **Contact:** China +86 18853236678 · Malaysia +60 13 729 6856 · WeChat: +86 18853236678 · WhatsApp: +60 13 729 6856
 
 **Website:** http://123.57.65.91/
@@ -52,5 +60,3 @@ In October 2023, we established WAYLINK Shipping (M) Sdn. Bhd. in Malaysia to ex
 **Languages:** Chinese · English
 
 **Focus:** international freight forwarding · supply chain services · dangerous goods logistics · overseas expansion · global logistics
-
-I believe logistics connects more than cargo—it connects businesses with opportunities around the world.
